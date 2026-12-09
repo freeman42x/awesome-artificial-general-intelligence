@@ -194,6 +194,7 @@ by GeorgiaTech The Core of Artificial Intelligence](https://www.udacity.com/cour
 
 * [AGI Society](http://www.agi-society.org/resources/)
 * [Linas Vepstas](https://linas.org/agi.html)
+* [Awesome Superintelligence & AI Safety](https://github.com/mm1-web/awesome-ai-superintelligence) - Curated index of books, papers, organizations, governance resources, and plain-language explainers on Superintelligence (ASI) and AI Safety.
 
 ## Contribute
 
